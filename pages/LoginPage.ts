@@ -15,6 +15,7 @@ export class LoginPage {
 
  async navigateToLoginPage() {
     await this.page.goto('/');
+    // Test comment from the local machine
  }
 
  async enterUsername(username: string) {
