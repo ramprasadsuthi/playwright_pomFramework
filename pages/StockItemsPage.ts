@@ -23,6 +23,7 @@ export class StockItemsPage {
 
  async clickOnSearchButton() {
     await this.searchButton.click();
+    // updating from GITHUB Server
  }
 }
 
